@@ -186,14 +186,7 @@ h3 {
     position: relative
 }
 
-.section-label {
-    position: absolute;
-    top: 39px;
-    left: clamp(24px, 5vw, 80px);
-    font: 10px 'DM Mono';
-    letter-spacing: .12em;
-    color: #8e8a85
-}
+
 
 .about {
     display: grid;
