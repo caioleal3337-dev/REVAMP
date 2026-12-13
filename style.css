@@ -112,9 +112,9 @@ h3 {
     margin: 0
 }
 
-.hero-logo {
-    height: 400px;
-    width: 1000px;
+
+    height: auto;
+    width: min(1000px, 100%);
     display: flex;
     justify-content: start;
 
