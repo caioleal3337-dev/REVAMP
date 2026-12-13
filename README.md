@@ -4,9 +4,9 @@ Landing page promocional para a banda REVAMP, com identidade visual escura, tipo
 
 ## Prévia: desktop e smartphone
 
-![Comparação do conceito do site REVAMP em computador e smartphone](img/responsive-preview.svg)
+![Prévia do site REVAMP em desktop e smartphone](img/responsive-preview.svg?v=e630098)
 
-> A imagem apresenta uma proposta de composição para desktop e smartphone. O código atual inclui a configuração de viewport, mas ainda não possui regras de layout mobile com breakpoints; a versão para smartphone é uma referência visual, não uma visualização do site já adaptado.
+> A imagem apresenta uma proposta visual para desktop e smartphone inspirada no design do site. O código atual ainda não possui regras de layout mobile com breakpoints; a versão para smartphone é uma referência, não uma visualização já implementada.
 
 ## Seções do site
 
