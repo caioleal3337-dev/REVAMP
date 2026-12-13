@@ -1,30 +1,30 @@
-# REVAMP — Site oficial
+# REVAMP — Official Website
 
-Landing page promocional para a banda REVAMP, com identidade visual escura, tipografia marcante e detalhes em vermelho. O projeto reúne informações da banda, músicas, agenda de shows e contato em uma única página.
+A promotional landing page for the band REVAMP, featuring a dark visual identity, bold typography, and red accents. The page brings together information about the band, its music, upcoming shows, and contact details.
 
-## Prévia: desktop e smartphone
+## Desktop and smartphone preview
 
-![Prévia do site REVAMP em desktop e smartphone](img/responsive-preview-v2.svg)
+![REVAMP website concept for desktop and smartphone](img/responsive-preview-v2.svg)
 
-> A imagem apresenta uma proposta visual para desktop e smartphone inspirada no design do site. O código atual ainda não possui regras de layout mobile com breakpoints; a versão para smartphone é uma referência, não uma visualização já implementada.
+> The image shows a visual concept for desktop and smartphone, inspired by the website's design. The current code does not yet include mobile breakpoints, so the smartphone layout is a visual reference rather than an implemented version of the site.
 
-## Seções do site
+## Website sections
 
-- **Hero:** apresentação da banda e atalhos para shows e músicas.
-- **A banda:** texto de apresentação e números do grupo.
-- **Músicas:** lista de faixas e links para plataformas.
-- **Shows:** agenda de apresentações.
-- **Contato:** informações para booking e formulário.
+- **Hero:** introduces the band and links to shows and music.
+- **The band:** background information and band statistics.
+- **Music:** track list and links to music platforms.
+- **Shows:** upcoming performance schedule.
+- **Contact:** booking details and a newsletter form.
 
-## Tecnologias
+## Technologies
 
 - HTML5
 - CSS3
 
-## Executar localmente
+## Run locally
 
-Clone o repositório e abra o arquivo index.html no navegador.
+Clone this repository and open index.html in your browser.
 
-## Demo
+## Live demo
 
-[Abrir o site publicado no GitHub Pages](https://caioleal3337-dev.github.io/REVAMP/)
+[Open the website on GitHub Pages](https://caioleal3337-dev.github.io/REVAMP/)
