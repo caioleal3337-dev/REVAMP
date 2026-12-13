@@ -4,7 +4,7 @@ A promotional landing page for the band REVAMP, featuring a dark visual identity
 
 ## Desktop and smartphone preview
 
-![REVAMP website concept for desktop and smartphone](img/responsive-preview-v2.svg)
+![REVAMP website concept for desktop and smartphone](img/responsive.jpg)
 
 > The image shows a visual concept for desktop and smartphone, inspired by the website's design. The current code does not yet include mobile breakpoints, so the smartphone layout is a visual reference rather than an implemented version of the site.
 
