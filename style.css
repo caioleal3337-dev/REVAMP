@@ -89,6 +89,7 @@ a {
     min-height: 630px;
     position: relative;
     display: flex;
+    align-items: center;
     flex-direction: row;
     align-items: center;
     padding: 0 clamp(24px, 10vw, 160px) 90px;
