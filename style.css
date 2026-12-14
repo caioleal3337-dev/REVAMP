@@ -78,6 +78,10 @@ a {
     letter-spacing: .08em
 }
 
+.mobile-menu {
+    display: none;
+}
+
 .header-cta span {
     color: var(--red);
     font-size: 18px;
@@ -596,52 +600,60 @@ footer a:hover {
 
 @media (max-width: 640px) {
     .topbar {
-        height: auto;
-        min-height: 64px;
-        padding: 8px 18px;
-        gap: 12px;
-        flex-wrap: wrap;
+        height: 42px;
+        min-height: 42px;
+        padding: 0 14px;
+        gap: 10px;
     }
 
     .topbar > .imglogo,
     .topbar > .imglogo img {
-        width: 42px;
-        height: 42px;
+        width: 28px;
+        height: 28px;
     }
 
     .topbar nav {
-        order: 3;
-        width: 100%;
-        justify-content: space-between;
-        gap: 12px;
-        padding: 4px 0 8px;
-        font-size: 10px;
+        display: none;
     }
 
     .header-cta {
         margin-left: auto;
-        font-size: 10px;
+        font-size: 8px;
+        letter-spacing: .04em;
+    }
+
+    .header-cta span {
+        font-size: 12px;
+    }
+
+    .mobile-menu {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        font-size: 17px;
+        line-height: 1;
     }
 
     .hero {
-        min-height: 520px;
-        height: calc(88svh - 64px);
-        padding: 24px 20px 48px;
+        min-height: 0;
+        height: clamp(190px, 43vh, 300px);
+        padding: 14px 18px 28px;
         background-position: 58% center;
     }
 
     .hero-logo {
-        width: min(100%, 520px);
+        width: min(100%, 340px);
     }
 
     .hero-actions {
-        gap: 8px;
-        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 0;
     }
 
     .button {
-        padding: 12px 10px;
-        font-size: 10px;
+        padding: 5px 8px;
+        font-size: 8px;
     }
 
     .button-red {
@@ -649,34 +661,43 @@ footer a:hover {
     }
 
     .button-red span {
-        margin-left: 6px;
+        margin-left: 5px;
     }
 
     .play-link {
-        font-size: 10px;
+        font-size: 8px;
     }
 
     .section {
-        padding: 72px 22px;
+        padding: 58px 20px;
     }
 
     .about {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 0;
+        padding: 0 20px 34px;
     }
 
     .about-image {
-        height: min(110vw, 440px);
+        height: clamp(190px, 58vw, 320px);
+        margin: 0 -20px 14px;
     }
 
     h1, h2 {
-        font-size: clamp(40px, 12vw, 64px);
+        font-size: clamp(32px, 10vw, 52px);
         line-height: 1;
-        overflow-wrap: anywhere;
+        overflow-wrap: normal;
     }
 
     .about-content > p:not(.eyebrow) {
-        font-size: 14px;
+        font-size: 11px;
+        line-height: 1.5;
+        margin-top: 10px;
+    }
+
+    .about-content .eyebrow {
+        margin: 0 0 4px;
+        font-size: 9px;
     }
 
     .stats {
