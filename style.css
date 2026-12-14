@@ -551,3 +551,276 @@ footer a:hover {
     overflow: hidden;
     clip: rect(0, 0, 0, 0)
 }
+
+/* Responsive layouts */
+@media (max-width: 900px) {
+    .hero {
+        min-height: 560px;
+        height: min(720px, 90vh);
+        padding: 0 7vw 56px;
+    }
+
+    .section {
+        padding: 96px clamp(28px, 7vw, 72px);
+    }
+
+    .about {
+        grid-template-columns: minmax(220px, .8fr) 1.2fr;
+        gap: 40px;
+    }
+
+    .about-image {
+        height: 500px;
+    }
+
+    h1, h2 {
+        font-size: clamp(44px, 7vw, 72px);
+        line-height: 1.02;
+    }
+
+    .album-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .album-feature {
+        height: clamp(260px, 45vw, 380px);
+    }
+
+    .contact {
+        padding: 80px clamp(28px, 7vw, 72px);
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 640px) {
+    .topbar {
+        height: auto;
+        min-height: 64px;
+        padding: 8px 18px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .topbar > .imglogo,
+    .topbar > .imglogo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .topbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 4px 0 8px;
+        font-size: 10px;
+    }
+
+    .header-cta {
+        margin-left: auto;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 520px;
+        height: calc(88svh - 64px);
+        padding: 24px 20px 48px;
+        background-position: 58% center;
+    }
+
+    .hero-logo {
+        width: min(100%, 520px);
+    }
+
+    .hero-actions {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .button {
+        padding: 12px 10px;
+        font-size: 10px;
+    }
+
+    .button-red {
+        line-height: 1.4;
+    }
+
+    .button-red span {
+        margin-left: 6px;
+    }
+
+    .play-link {
+        font-size: 10px;
+    }
+
+    .section {
+        padding: 72px 22px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .about-image {
+        height: min(110vw, 440px);
+    }
+
+    h1, h2 {
+        font-size: clamp(40px, 12vw, 64px);
+        line-height: 1;
+        overflow-wrap: anywhere;
+    }
+
+    .about-content > p:not(.eyebrow) {
+        font-size: 14px;
+    }
+
+    .stats {
+        margin-top: 34px;
+        gap: 18px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .stats strong {
+        font-size: 36px;
+    }
+
+    .stats small {
+        font-size: 8px;
+        white-space: normal;
+    }
+
+    .music-heading {
+        margin-bottom: 34px;
+    }
+
+    .album-feature {
+        height: 260px;
+    }
+
+    .album-overlay {
+        padding: 20px;
+    }
+
+    .album-overlay h3 {
+        font-size: 38px;
+        line-height: 1.1;
+    }
+
+    .album-overlay a {
+        right: 18px;
+        bottom: 20px;
+    }
+
+    .track-list > a {
+        grid-template-columns: 28px minmax(0, 1fr) 40px 18px;
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .listen-on {
+        gap: 14px;
+        flex-wrap: wrap;
+        font-size: 10px;
+    }
+
+    .shows-title {
+        margin-bottom: 32px;
+    }
+
+    .show-list > a {
+        grid-template-columns: 74px minmax(0, 1fr);
+        gap: 8px 12px;
+        padding: 18px 2px;
+    }
+
+    .show-list time b {
+        font-size: 32px;
+    }
+
+    .show-list strong {
+        font-size: 14px;
+    }
+
+    .show-list small {
+        font-size: 9px;
+    }
+
+    .ticket {
+        grid-column: 2;
+        font-size: 10px;
+    }
+
+    .contact {
+        padding: 72px 22px;
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .contact h2 {
+        font-size: clamp(48px, 14vw, 76px);
+    }
+
+    .contact form {
+        width: 100%;
+        max-width: none;
+    }
+
+    .contact form p {
+        font-size: 14px;
+    }
+
+    .contact input {
+        font-size: 13px;
+    }
+
+    .contact button {
+        font-size: 10px;
+    }
+
+    footer {
+        padding: 22px;
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+
+    footer p {
+        line-height: 1.6;
+    }
+
+    footer div {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 380px) {
+    .topbar nav {
+        font-size: 9px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .stats {
+        gap: 12px;
+    }
+
+    .stats strong {
+        font-size: 32px;
+    }
+
+    .track-list > a {
+        grid-template-columns: 24px minmax(0, 1fr) 35px 16px;
+        font-size: 11px;
+    }
+}
